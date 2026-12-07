@@ -1,0 +1,3 @@
+nuvio_home_backup_*.json
+__pycache__/
+*.pyc
